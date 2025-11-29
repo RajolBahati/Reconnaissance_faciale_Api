@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.vscode/
+
+# Environnement virtuel
+venv/
+.venv/
+
+# Flask/ML
+instance/
